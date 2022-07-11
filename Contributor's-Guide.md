@@ -15,8 +15,6 @@
 
 ## Bug Reports and Fixes
 
-### Procedures
-
 1. Report the bug<br>
     a. Create an Issue describing the bug. Or Post the issue on the [Discussions board](https://github.com/NCAR/container-dtc-nwp/discussions).<br>
     b. Select the appropriate tags to indicate what parts of the system the bug affects.
