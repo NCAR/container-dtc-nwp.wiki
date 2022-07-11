@@ -1,8 +1,7 @@
 # What can be contributed?
 * New case studies
-* Code/workflow enhancements
-* Suggestions for future improvements
 * Bug reports
+* Suggestions for enhancements
 
 
 ## New Case Studies
@@ -14,26 +13,21 @@
 ### Procedures
 1. 
 
-## Code/Workflow Enhancements
-
-### Requirements
-* ICBC data
-* Scripts
+## Bug Reports and Fixes
 
 ### Procedures
-1. 
 
+1. Report the bug<br>
+    a. Create an Issue describing the bug. Or Post the issue on the [Discussions board](https://github.com/NCAR/container-dtc-nwp/discussions).<br>
+    b. Select the appropriate tags to indicate what parts of the system the bug affects.
 
-## Suggestions for future improvements
+2. Submit a bug fix (if identified)<br>
+   a. Create a branch called feature/issue_[##]_[description]<br>
+   b. Apply the bug fix to that branch.<br>
+   c. Test the fix<br>
+   d. Create a Pull Request using the Pull Request template to fill in the proper information.<br>
 
-### Requirements
-* ICBC data
-* Scripts
+## Suggestions for Enhancements
 
-### Procedures
-1. 
+Post a message under the [Ideas category](https://github.com/NCAR/container-dtc-nwp/discussions/categories/ideas) of the Discussions board.  
 
-## Bug Reports
-
-### Procedures
-1. Create an Issue describing the bug following the Issue template.  
