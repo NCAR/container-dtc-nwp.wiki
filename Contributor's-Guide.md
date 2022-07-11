@@ -1,7 +1,7 @@
 # What can be contributed?
-* New case studies
-* Bug reports
-* Suggestions for enhancements
+* [New case studies](https://github.com/NCAR/container-dtc-nwp/wiki/Contributor's-Guide#new-case-studies)
+* [Bug reports and fixes](https://github.com/NCAR/container-dtc-nwp/wiki/Contributor's-Guide#bug-reports-and-fixes)
+* [Suggestions for enhancements](https://github.com/NCAR/container-dtc-nwp/wiki/Contributor's-Guide#suggestions-for-enhancements)
 
 
 ## New Case Studies
