@@ -7,11 +7,16 @@
 ## New Case Studies
 
 ### Requirements
-* ICBC data
-* Scripts
+* **Description of case and configuration:** A brief descriptions of the case of interest, model configuration and motivation for providing the case to the broader community.
+* **ICBC data:** Depending on size of data, we may be able to host a copy. Otherwise access to the necessary input data for initial and boundary conditions is required.
+* **Scripts:** Set of case-specific scripts designed in the same manner as those currently provided in the repository to run this new case.
+* **Computation Reqs:** Overview of computational requirements to run the case.
 
 ### Procedures
-1. 
+1. Post a message in the [Customization category](https://github.com/NCAR/container-dtc-nwp/discussions/categories/customization) of the Discussions Board indicating your interest in contributing a new case to trigger a code manager assignment.  
+2. Gather all of the requirements listed above.
+3. Thoroughly test the new case with the most recent release of the system.
+4. Work with code manager to finalize the contribution.  
 
 ## Bug Reports and Fixes
 
