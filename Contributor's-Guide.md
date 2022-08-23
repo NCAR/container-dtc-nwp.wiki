@@ -28,7 +28,7 @@
 2. Submit a bug fix (if identified)<br>
    a. Create a branch called feature/issue_[##]_[description]<br>
    b. Apply the bug fix to that branch.<br>
-   c. Test the fix<br>
+   c. Test the fix.<br>
    d. Create a Pull Request using the Pull Request template to fill in the proper information.<br>
 
 ## Suggestions for Enhancements
